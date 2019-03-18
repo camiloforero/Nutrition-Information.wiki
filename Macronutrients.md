@@ -18,6 +18,15 @@ They can be of three types
 ### Essential
 They can only be obtained from diet, it is very important to have a little of each everyday
 
+Name | Function | Daily dose | Containing food
+---- | -------- | ---------- | ---------------
+Tryptophan | Precursor of serotonin | | Chocolate
+
+#### Tips
+* Chocolate: TODO: specifics of chocolate
+
+* Specifics of what to do to make serotonin available. Consider a new section for neurotransmitters only, cycle of melanine serotonin dopamine and all that info
+
 ### Conditionally essential
 They can usually be synthetized by the body under normal conditions, but it might not be able to under certain situations of stress.
 
