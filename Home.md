@@ -2,6 +2,7 @@
 
 Good nutrition is mostly overlooked in our modern world, and there are lots of conflicting information out there.
 Worse, some of the information out is purposefully misleading, due to the influence of the sugar lobby in the US, which on its turn influenced nutrition science all around the world (https://www.nytimes.com/2016/09/13/well/eat/how-the-sugar-industry-shifted-blame-to-fat.html)
+Wheat and milk are also powerful lobbies that have made their mark
 
 TODO: Read this article and then write a little bit about it
 https://www.theguardian.com/books/2019/mar/16/snack-attacks-the-toxic-truth-about-the-way-we-eat?CMP=fb_gu&fbclid=IwAR1eWvV0sj2j6R9AWOTMlHn4UKkjwhxIq5-Xln2Myu_ynvnnrbsnDae5vNw
