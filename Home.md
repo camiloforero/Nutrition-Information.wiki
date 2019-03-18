@@ -31,6 +31,5 @@ https://www.theguardian.com/books/2019/mar/16/snack-attacks-the-toxic-truth-abou
 * Look out for fairtrade products
 * Look for organic at least, or free range animal products
 * **Most (almost virtually all)** labourers are underpaid .There cannot be ethical production under capitalism, so as long as we live under this system be aware you can't do things perfectly. Instead of beating yourself up over it do your best, keep always improving and ~seize the means of production~ support ethical producers wherever you can find them and whenever you can afford them
-
-[image of girl eating vegetable products sitting on top of a pyramid of suffering humanity]
+![Vegan is not cruelty free](https://raw.githubusercontent.com/camiloforero/Nutrition-Information/master/Vegan%20is%20not%20cruelty%20free.jpg)
 * Vegetarianism and veganism aren't necessarily a solution, they shift the suffering elsewhere, and if not done very carefully you will end up hurting yourself, and you need that energy to fight the system instead, I guess
