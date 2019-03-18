@@ -24,3 +24,10 @@ https://www.theguardian.com/books/2019/mar/16/snack-attacks-the-toxic-truth-abou
 ## General stuff
 
 * Stale food loses nutritional value. Just don't eat it
+
+## Ethical eating
+* Look out for fairtrade products
+* Look for organic at least, or free range animal products
+* There cannot be ethical production under capitalism, so as long as we live under this system be aware you can't do things perfectly. Instead of beating yourself up over it do your best, keep always improving and ~seize the means of production~ support ethical producers wherever you can find them and whenever you can afford them
+[image of girl eating vegetable products sitting on top of a pyramid of suffering humanity]
+* Vegetarianism and veganism aren't necessarily a solution, they shift the suffering elsewhere, and if not done very carefully you will end up hurting yourself, and you need that energy to fight the system instead, I guess
