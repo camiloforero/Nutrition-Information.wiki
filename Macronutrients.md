@@ -2,7 +2,11 @@
 
 ## Carbs
 
-One gram of carb holds 4 calories
+One gram of carb holds 4 calories.
+COme from vegetables
+
+Rice: Brown rice, Basmati rice, jasmine rice
+Avoid white rice (why?
 ## Fats
 
 One gram of fat holds 9 calories
