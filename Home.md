@@ -25,7 +25,7 @@ https://www.theguardian.com/books/2019/mar/16/snack-attacks-the-toxic-truth-abou
 ## General stuff
 
 * Stale food loses nutritional value. Just don't eat it
-* Stevia extract is good for sweetening without adding additional sugar to things (what about other artificial sweeteners? Check the coffee place for those)
+* Stevia extract is good for sweetening without adding additional sugar to things (what about other artificial sweeteners? Like sucralose-containing splenda? Check the coffee place for those)
 
 ## Ethical eating
 * Look out for fairtrade products
