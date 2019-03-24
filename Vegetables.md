@@ -6,8 +6,15 @@ Here goes all about vegetables
 
 Type | What are they good for | Examples
 ---- | ---------------------- | --------
-**Cruciferous** | | Broccoli, cauliflower, cabbage, bok choi, brussel sprouts, kale, collard greens, arugula/rocket
-**Dark leafy greens** | | Spinach, baby spinach
+**Cruciferous** | | Broccoli, cauliflower, cabbage, bok choi, brussel sprouts, kale, collard greens
+**Dark leafy greens** | | Spinach, baby spinach, arugula/rocket
+Fruits | | Capsicum, chilli
+Marrow | | Pumpkin, zuccini, squash
+Root/tuber | | Potato, sweet potato, yuca
+Alium/Bulbs | | Onions
+Fungi | | Mushrooms
+Legumes | Protein, | Beans, peas, chickpeas 
+Seeds | | Sunflower, quinoa, pumpkin, grass
 
 ## Preservation
 
