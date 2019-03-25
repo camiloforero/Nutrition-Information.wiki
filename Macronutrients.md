@@ -6,10 +6,29 @@ One gram of carb holds 4 calories.
 COme from vegetables
 
 Rice: Brown rice, Basmati rice, jasmine rice
-Avoid white rice (why?
+White rice should be avoided as it removes the outer casing from the rice, which has fiber and other nutrients. White rice will cause a glycemic overload, followed by a glycemic crash
 ## Fats
 
 One gram of fat holds 9 calories
+
+Fat can be monoinsaturated, polyinsaturated and saturated.
+
+### Vegetable oils
+
+#### Low heat
+* Macadamia oil: Nutty, ideal on small amounts'
+* Coconut oil: For baking, use ocasionally, on stovetop
+
+#### Medium heat
+* Palm oil: It's fragrant, red in color, shouldn't be put on clothes
+* Olive oil: Look for a light/mild option if extra virgin
+* Avocado oil
+
+#### High heat
+* Sunflower oil: Not great but better than other kinds, can be used for frying
+* Peanut oil
+* Sesame oil: For sauteeing or on salads, a little goes a long way
+
 ## Protein
 
 One gram of protein holds 4 calories
